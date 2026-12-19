@@ -61,6 +61,7 @@ Curated by **AccuScript** — experts in systematic reviews, medical writing, an
 - [Google Scholar](https://scholar.google.com/) — Broad academic search engine
 
 ---
+- [OpiCalc Research PICO Search String Builder](https://www.opicalc.com/research/tools/pico-search-string) — Free browser tool for drafting a PICO-based search; review and adapt the query for each database.
 
 ## 🧪 Screening & Review Tools
 
