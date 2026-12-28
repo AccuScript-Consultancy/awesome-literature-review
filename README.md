@@ -130,6 +130,7 @@ Curated by **AccuScript** — experts in systematic reviews, medical writing, an
 - [PROSPERO Registration](https://www.crd.york.ac.uk/prospero/) — Protocol registration for systematic reviews
 - [GRADE Guidelines](https://www.gradeworkinggroup.org/) — Framework for assessing evidence quality
 - [JBI Critical Appraisal Tools](https://jbi.global/critical-appraisal-tools) — Checklists for evaluating studies
+- [Literature Review Matrix & Research Reading Tracker](https://draftledger.store/products/literature-review-matrix) — Spreadsheet for a reading list, one-row-per-paper extraction and theme counts, in Excel and Google Sheets
 
 ---
 
